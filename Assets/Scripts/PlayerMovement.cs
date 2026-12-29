@@ -3,10 +3,12 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [SerializeField] private float speed = 5f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+    
     }
 
     void Update()
@@ -30,6 +32,6 @@ public class PlayerMovement : MonoBehaviour
             direction.z -= 1;
         }
 
-        transform.position += direction * 5f * Time.deltaTime;   
+        transform.position += direction.normalized * speed * Time.deltaTime;   
     }
 }
