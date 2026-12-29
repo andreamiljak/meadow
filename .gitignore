@@ -1,0 +1,21 @@
+# Unity rebuilds these
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Editor files
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# System files
+.DS_Store
+Thumbs.db
